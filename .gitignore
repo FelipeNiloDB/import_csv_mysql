@@ -1,0 +1,5 @@
+# Arquivos sensíveis e pastas
+.env
+data/
+__pycache__/
+*.pyc
